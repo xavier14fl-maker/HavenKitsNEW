@@ -1,0 +1,49 @@
+# Kits for HavenKits.
+# cooldown: seconds between claims. 0 = no cooldown.
+# once: true = each player can only claim it a single time ever.
+# permission: leave "" and the kit needs havenkits.<kitname> (e.g. havenkits.haven).
+#             Set a custom permission here to use a different one instead.
+# Items: material (see Minecraft material names), amount, optional name, lore, enchants.
+# Enchants use "name:level", e.g. "sharpness:3", "unbreaking:2".
+
+messages:
+  prefix: "&8[&bHaven&8] &7"
+  received: "You received the &b%kit% &7kit!"
+  cooldown: "&cYou can claim &f%kit% &cagain in &f%time%&c."
+  once: "&cYou already claimed the &f%kit% &ckit."
+  no-permission: "&cYou don't have permission for that kit."
+  unknown-kit: "&cThat kit doesn't exist."
+  inventory-full: "&eYour inventory was full, some items were dropped at your feet."
+  reloaded: "Config reloaded."
+
+kits:
+  haven:
+    cooldown: 86400   # 24 hours
+    once: false
+    permission: ""
+    items:
+      - material: BREAD
+        amount: 16
+      - material: IRON_SWORD
+        amount: 1
+        name: "&bHaven Blade"
+        lore:
+          - "&7A gift from Haven."
+        enchants:
+          - "sharpness:1"
+          - "unbreaking:2"
+      - material: IRON_PICKAXE
+        amount: 1
+        enchants:
+          - "efficiency:2"
+      - material: TORCH
+        amount: 32
+  starter:
+    cooldown: 0
+    once: true
+    permission: ""
+    items:
+      - material: STONE_AXE
+        amount: 1
+      - material: COOKED_BEEF
+        amount: 10

@@ -1,0 +1,20 @@
+name: HavenKits
+version: '${project.version}'
+main: com.haven.kits.HavenKits
+api-version: '1.21'
+description: Kits you create in-game. Every kit gets its own /command.
+commands:
+  kit:
+    description: Claim a kit or manage kits
+    usage: /kit <name | create | edit | delete | reset | reload | list>
+    aliases: [kits]
+permissions:
+  havenkits.use:
+    description: Claim kits
+    default: true
+  havenkits.bypass:
+    description: Ignore kit cooldowns
+    default: op
+  havenkits.admin:
+    description: Create, edit, delete kits and reset cooldowns
+    default: op
